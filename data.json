@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:37:54.854000Z",
+  "generated_at": "2026-12-04T19:05:33.140700Z",
   "results": [
     {
       "symbol": "IDBI",
@@ -9,7 +9,7 @@
         "ema13": 77.56,
         "ema21": 78.32,
         "rsi": 32.9,
-        "efi": -1457455.0,
+        "efi": -1458032.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -27,15 +27,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 83.36,
-        "dist_pct": -9.66,
+        "ema21": 83.47,
+        "dist_pct": -8.4,
         "prior_uptrend_pct": 33.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 90.26,
-        "dist_to_top_pct": -16.57,
+        "dist_to_top_pct": -15.29,
         "latest_confirmed_top": 85.64,
-        "dist_from_latest_top_pct": -12.06,
+        "dist_from_latest_top_pct": -10.71,
         "ema_falling_from_top": true
       }
     },
@@ -47,7 +47,7 @@
         "ema13": 255.93,
         "ema21": 250.89,
         "rsi": 66.4,
-        "efi": 120773246.0,
+        "efi": 120775574.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -75,7 +75,7 @@
         "ema13": 751.58,
         "ema21": 742.2,
         "rsi": 59.6,
-        "efi": 9319093.0,
+        "efi": 9321405.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -87,21 +87,21 @@
         "sma200": 731.61,
         "rsi": 59.6,
         "macd_hist": 0.03,
-        "vol_ratio": 0.86,
+        "vol_ratio": 0.87,
         "signal": "Bullish",
         "direction": "buy",
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 658.1,
-        "dist_pct": 17.45,
+        "ema21": 658.01,
+        "dist_pct": 17.32,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 128.62,
-        "dist_to_top_pct": 500.97,
+        "dist_to_top_pct": 500.19,
         "latest_confirmed_top": 107.42,
-        "dist_from_latest_top_pct": 619.54,
+        "dist_from_latest_top_pct": 618.61,
         "ema_falling_from_top": false
       }
     },
@@ -113,7 +113,7 @@
         "ema13": 2295.13,
         "ema21": 2305.49,
         "rsi": 55.1,
-        "efi": 17256670.0,
+        "efi": 17256741.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -131,15 +131,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 1532.7,
-        "dist_pct": 55.67,
+        "ema21": 1528.07,
+        "dist_pct": 52.81,
         "prior_uptrend_pct": 92.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 759.68,
-        "dist_to_top_pct": 214.06,
+        "dist_to_top_pct": 207.36,
         "latest_confirmed_top": 759.68,
-        "dist_from_latest_top_pct": 214.06,
+        "dist_from_latest_top_pct": 207.36,
         "ema_falling_from_top": false
       }
     },
@@ -151,7 +151,7 @@
         "ema13": 389.57,
         "ema21": 386.91,
         "rsi": 53.6,
-        "efi": -226001.0,
+        "efi": -226111.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -169,15 +169,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 324.88,
-        "dist_pct": 20.05,
+        "ema21": 326.6,
+        "dist_pct": 25.2,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 554.81,
-        "dist_to_top_pct": -29.71,
+        "dist_to_top_pct": -26.3,
         "latest_confirmed_top": 220.47,
-        "dist_from_latest_top_pct": 76.89,
+        "dist_from_latest_top_pct": 85.47,
         "ema_falling_from_top": false
       }
     },
@@ -189,7 +189,7 @@
         "ema13": 1946.81,
         "ema21": 1969.09,
         "rsi": 39.3,
-        "efi": -3089470.0,
+        "efi": -3089427.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -217,7 +217,7 @@
         "ema13": 415.55,
         "ema21": 419.96,
         "rsi": 42.2,
-        "efi": -173215.0,
+        "efi": -173102.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -235,15 +235,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 417.67,
-        "dist_pct": -2.15,
+        "ema21": 417.35,
+        "dist_pct": -2.92,
         "prior_uptrend_pct": 83.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 420.37,
-        "dist_to_top_pct": -2.78,
+        "dist_to_top_pct": -3.62,
         "latest_confirmed_top": 420.37,
-        "dist_from_latest_top_pct": -2.78,
+        "dist_from_latest_top_pct": -3.62,
         "ema_falling_from_top": true
       }
     },
@@ -255,7 +255,7 @@
         "ema13": 914.84,
         "ema21": 901.72,
         "rsi": 71.4,
-        "efi": 32957192.0,
+        "efi": 32958629.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -273,15 +273,15 @@
         "stage": "Stage 4 \u2014 above 20/50/100/200 SMA, RSI/MACD/volume confirmed"
       },
       "monthly": {
-        "ema21": 685.22,
-        "dist_pct": 41.41,
+        "ema21": 684.26,
+        "dist_pct": 40.08,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 618.62,
-        "dist_to_top_pct": 56.64,
+        "dist_to_top_pct": 54.94,
         "latest_confirmed_top": 517.24,
-        "dist_from_latest_top_pct": 87.34,
+        "dist_from_latest_top_pct": 85.31,
         "ema_falling_from_top": false
       }
     },
@@ -293,7 +293,7 @@
         "ema13": 3374.63,
         "ema21": 3314.18,
         "rsi": 65.8,
-        "efi": 12094549.0,
+        "efi": 12094627.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -311,15 +311,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 2405.25,
-        "dist_pct": 44.34,
+        "ema21": 2402.22,
+        "dist_pct": 43.13,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 3058.48,
-        "dist_to_top_pct": 13.51,
+        "dist_to_top_pct": 12.42,
         "latest_confirmed_top": 1771.71,
-        "dist_from_latest_top_pct": 95.96,
+        "dist_from_latest_top_pct": 94.07,
         "ema_falling_from_top": false
       }
     },
@@ -331,7 +331,7 @@
         "ema13": 1265.26,
         "ema21": 1253.95,
         "rsi": 63.6,
-        "efi": 42168741.0,
+        "efi": 42169415.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -349,15 +349,15 @@
         "stage": "Stage 4 \u2014 above 20/50/100/200 SMA, RSI/MACD/volume confirmed"
       },
       "monthly": {
-        "ema21": 974.61,
-        "dist_pct": 40.82,
+        "ema21": 977.08,
+        "dist_pct": 43.23,
         "prior_uptrend_pct": 83.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 698.62,
-        "dist_to_top_pct": 96.44,
+        "dist_to_top_pct": 100.32,
         "latest_confirmed_top": 698.62,
-        "dist_from_latest_top_pct": 96.44,
+        "dist_from_latest_top_pct": 100.32,
         "ema_falling_from_top": false
       }
     },
@@ -369,7 +369,7 @@
         "ema13": 10268.6,
         "ema21": 9945.11,
         "rsi": 71.3,
-        "efi": 21737482.0,
+        "efi": 21737196.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -387,15 +387,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 7120.92,
-        "dist_pct": 51.46,
+        "ema21": 7113.11,
+        "dist_pct": 50.41,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 4076.25,
-        "dist_to_top_pct": 164.58,
+        "dist_to_top_pct": 162.47,
         "latest_confirmed_top": 3665.41,
-        "dist_from_latest_top_pct": 194.24,
+        "dist_from_latest_top_pct": 191.89,
         "ema_falling_from_top": false
       }
     },
@@ -407,7 +407,7 @@
         "ema13": 501.02,
         "ema21": 493.16,
         "rsi": 54.9,
-        "efi": 9983944.0,
+        "efi": 9983908.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -425,15 +425,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 440.41,
-        "dist_pct": 13.34,
+        "ema21": 440.12,
+        "dist_pct": 12.7,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 417.66,
-        "dist_to_top_pct": 19.51,
+        "dist_to_top_pct": 18.76,
         "latest_confirmed_top": 413.55,
-        "dist_from_latest_top_pct": 20.7,
+        "dist_from_latest_top_pct": 19.94,
         "ema_falling_from_top": false
       }
     },
@@ -445,7 +445,7 @@
         "ema13": 1960.84,
         "ema21": 1926.76,
         "rsi": 69.4,
-        "efi": 7405735.0,
+        "efi": 7407432.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -463,15 +463,15 @@
         "stage": "Stage 4 \u2014 above 20/50/100/200 SMA, RSI/MACD/volume confirmed"
       },
       "monthly": {
-        "ema21": 1787.39,
-        "dist_pct": 14.78,
+        "ema21": 1785.72,
+        "dist_pct": 13.85,
         "prior_uptrend_pct": 83.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1738.99,
-        "dist_to_top_pct": 17.97,
+        "dist_to_top_pct": 16.91,
         "latest_confirmed_top": 1738.99,
-        "dist_from_latest_top_pct": 17.97,
+        "dist_from_latest_top_pct": 16.91,
         "ema_falling_from_top": false
       }
     },
@@ -483,7 +483,7 @@
         "ema13": 2398.36,
         "ema21": 2371.28,
         "rsi": 69.3,
-        "efi": 2799112.0,
+        "efi": 2799120.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -501,8 +501,8 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 1757.66,
-        "dist_pct": 37.97,
+        "ema21": 1758.66,
+        "dist_pct": 38.51,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
@@ -521,7 +521,7 @@
         "ema13": 135.3,
         "ema21": 134.07,
         "rsi": 56.8,
-        "efi": 23002474.0,
+        "efi": 23002527.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -549,7 +549,7 @@
         "ema13": 454.12,
         "ema21": 446.42,
         "rsi": 63.5,
-        "efi": 8608099.0,
+        "efi": 8608115.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -567,15 +567,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 429.17,
-        "dist_pct": 7.35,
+        "ema21": 429.08,
+        "dist_pct": 7.15,
         "prior_uptrend_pct": 83.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 528.48,
-        "dist_to_top_pct": -12.83,
+        "dist_to_top_pct": -13.01,
         "latest_confirmed_top": 427.35,
-        "dist_from_latest_top_pct": 7.8,
+        "dist_from_latest_top_pct": 7.58,
         "ema_falling_from_top": false
       }
     },
@@ -587,7 +587,7 @@
         "ema13": 2234.02,
         "ema21": 2168.56,
         "rsi": 68.3,
-        "efi": 73793346.0,
+        "efi": 73793220.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -605,15 +605,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 1696.91,
-        "dist_pct": 40.33,
+        "ema21": 1698.91,
+        "dist_pct": 41.46,
         "prior_uptrend_pct": 92.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1234.98,
-        "dist_to_top_pct": 92.82,
+        "dist_to_top_pct": 94.6,
         "latest_confirmed_top": 1234.98,
-        "dist_from_latest_top_pct": 92.82,
+        "dist_from_latest_top_pct": 94.6,
         "ema_falling_from_top": false
       }
     },
@@ -625,7 +625,7 @@
         "ema13": 548.05,
         "ema21": 554.37,
         "rsi": 38.3,
-        "efi": -1735330.0,
+        "efi": -1735960.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -643,16 +643,16 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 537.67,
-        "dist_pct": -0.39,
+        "ema21": 538.03,
+        "dist_pct": 0.28,
         "prior_uptrend_pct": 83.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 540.02,
-        "dist_to_top_pct": -0.83,
-        "latest_confirmed_top": 537.88,
-        "dist_from_latest_top_pct": -0.43,
-        "ema_falling_from_top": true
+        "dist_to_top_pct": -0.09,
+        "latest_confirmed_top": 540.02,
+        "dist_from_latest_top_pct": -0.09,
+        "ema_falling_from_top": false
       }
     },
     {
@@ -663,7 +663,7 @@
         "ema13": 361.96,
         "ema21": 363.1,
         "rsi": 34.3,
-        "efi": -45544596.0,
+        "efi": -45565412.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -681,15 +681,15 @@
         "stage": "Below 50/100 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 283.86,
-        "dist_pct": 16.96,
+        "ema21": 283.45,
+        "dist_pct": 15.54,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 72.48,
-        "dist_to_top_pct": 358.06,
+        "dist_to_top_pct": 351.85,
         "latest_confirmed_top": 37.25,
-        "dist_from_latest_top_pct": 791.34,
+        "dist_from_latest_top_pct": 779.26,
         "ema_falling_from_top": false
       }
     },
@@ -747,15 +747,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 1513.51,
-        "dist_pct": 22.5,
+        "ema21": 1510.65,
+        "dist_pct": 20.65,
         "prior_uptrend_pct": 83.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1234.24,
-        "dist_to_top_pct": 50.21,
+        "dist_to_top_pct": 47.67,
         "latest_confirmed_top": 1234.24,
-        "dist_from_latest_top_pct": 50.21,
+        "dist_from_latest_top_pct": 47.67,
         "ema_falling_from_top": false
       }
     },
@@ -767,7 +767,7 @@
         "ema13": 566.9,
         "ema21": 562.41,
         "rsi": 56.0,
-        "efi": 86478.0,
+        "efi": 86477.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -785,15 +785,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 525.31,
-        "dist_pct": 8.9,
+        "ema21": 526.85,
+        "dist_pct": 11.8,
         "prior_uptrend_pct": 67.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 725.82,
-        "dist_to_top_pct": -21.19,
+        "dist_to_top_pct": -18.85,
         "latest_confirmed_top": 487.03,
-        "dist_from_latest_top_pct": 17.46,
+        "dist_from_latest_top_pct": 20.94,
         "ema_falling_from_top": false
       }
     },
@@ -805,7 +805,7 @@
         "ema13": 697.11,
         "ema21": 693.23,
         "rsi": 54.7,
-        "efi": 19464284.0,
+        "efi": 19464559.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -823,15 +823,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 715.75,
-        "dist_pct": -1.29,
+        "ema21": 716.01,
+        "dist_pct": -0.92,
         "prior_uptrend_pct": 17.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1067.16,
-        "dist_to_top_pct": -33.79,
+        "dist_to_top_pct": -33.52,
         "latest_confirmed_top": 726.31,
-        "dist_from_latest_top_pct": -2.72,
+        "dist_from_latest_top_pct": -2.32,
         "ema_falling_from_top": true
       }
     },
@@ -843,7 +843,7 @@
         "ema13": 275.98,
         "ema21": 283.44,
         "rsi": 34.8,
-        "efi": -27539627.0,
+        "efi": -27528746.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -861,15 +861,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 276.45,
-        "dist_pct": -4.14,
+        "ema21": 276.62,
+        "dist_pct": -3.53,
         "prior_uptrend_pct": 92.0,
-        "signal": "Broke below EMA21",
-        "direction": "sell",
+        "signal": "Pullback \u2014 testing EMA21",
+        "direction": "buy",
         "highest_confirmed_top": 278.86,
-        "dist_to_top_pct": -4.97,
+        "dist_to_top_pct": -4.31,
         "latest_confirmed_top": 278.86,
-        "dist_from_latest_top_pct": -4.97,
+        "dist_from_latest_top_pct": -4.31,
         "ema_falling_from_top": true
       }
     },
@@ -881,7 +881,7 @@
         "ema13": 1995.64,
         "ema21": 1985.0,
         "rsi": 52.8,
-        "efi": 1377633.0,
+        "efi": 1377639.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -899,15 +899,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 1664.15,
-        "dist_pct": 19.75,
+        "ema21": 1663.98,
+        "dist_pct": 19.65,
         "prior_uptrend_pct": 67.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1419.97,
-        "dist_to_top_pct": 40.35,
+        "dist_to_top_pct": 40.21,
         "latest_confirmed_top": 1419.97,
-        "dist_from_latest_top_pct": 40.35,
+        "dist_from_latest_top_pct": 40.21,
         "ema_falling_from_top": false
       }
     },
@@ -919,7 +919,7 @@
         "ema13": 4189.61,
         "ema21": 4200.89,
         "rsi": 60.9,
-        "efi": 100340814.0,
+        "efi": 100345493.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -937,15 +937,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 3693.3,
-        "dist_pct": 21.26,
+        "ema21": 3686.58,
+        "dist_pct": 19.47,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1902.84,
-        "dist_to_top_pct": 135.35,
+        "dist_to_top_pct": 131.47,
         "latest_confirmed_top": 1902.84,
-        "dist_from_latest_top_pct": 135.35,
+        "dist_from_latest_top_pct": 131.47,
         "ema_falling_from_top": false
       }
     },
@@ -957,7 +957,7 @@
         "ema13": 168.31,
         "ema21": 170.15,
         "rsi": 39.0,
-        "efi": -178208.0,
+        "efi": -178231.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -975,15 +975,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 156.98,
-        "dist_pct": 3.68,
+        "ema21": 156.86,
+        "dist_pct": 2.9,
         "prior_uptrend_pct": 83.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 150.48,
-        "dist_to_top_pct": 8.16,
+        "dist_to_top_pct": 7.27,
         "latest_confirmed_top": 150.48,
-        "dist_from_latest_top_pct": 8.16,
+        "dist_from_latest_top_pct": 7.27,
         "ema_falling_from_top": false
       }
     },
@@ -995,7 +995,7 @@
         "ema13": 1153.49,
         "ema21": 1146.77,
         "rsi": 47.0,
-        "efi": 335649.0,
+        "efi": 335483.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -1013,15 +1013,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 988.43,
-        "dist_pct": 14.42,
+        "ema21": 991.32,
+        "dist_pct": 17.3,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1007.25,
-        "dist_to_top_pct": 12.29,
+        "dist_to_top_pct": 15.44,
         "latest_confirmed_top": 861.31,
-        "dist_from_latest_top_pct": 31.31,
+        "dist_from_latest_top_pct": 35.0,
         "ema_falling_from_top": false
       }
     },
@@ -1061,7 +1061,7 @@
         "ema13": 1425.77,
         "ema21": 1404.42,
         "rsi": 57.5,
-        "efi": 14068709.0,
+        "efi": 14068865.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1079,15 +1079,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 1328.66,
-        "dist_pct": 7.65,
+        "ema21": 1329.0,
+        "dist_pct": 7.9,
         "prior_uptrend_pct": 33.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1339.84,
-        "dist_to_top_pct": 6.75,
+        "dist_to_top_pct": 7.03,
         "latest_confirmed_top": 1310.76,
-        "dist_from_latest_top_pct": 9.12,
+        "dist_from_latest_top_pct": 9.4,
         "ema_falling_from_top": false
       }
     },
@@ -1117,15 +1117,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 16794.09,
-        "dist_pct": 29.33,
+        "ema21": 16805.91,
+        "dist_pct": 30.01,
         "prior_uptrend_pct": 92.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 12373.79,
-        "dist_to_top_pct": 75.53,
+        "dist_to_top_pct": 76.58,
         "latest_confirmed_top": 12373.79,
-        "dist_from_latest_top_pct": 75.53,
+        "dist_from_latest_top_pct": 76.58,
         "ema_falling_from_top": false
       }
     },
@@ -1137,7 +1137,7 @@
         "ema13": 329.12,
         "ema21": 335.75,
         "rsi": 39.2,
-        "efi": -2316598.0,
+        "efi": -2316363.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1155,15 +1155,15 @@
         "stage": "Below 50/100 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 280.31,
-        "dist_pct": 13.52,
+        "ema21": 279.58,
+        "dist_pct": 10.95,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 236.17,
-        "dist_to_top_pct": 34.73,
+        "dist_to_top_pct": 31.35,
         "latest_confirmed_top": 236.17,
-        "dist_from_latest_top_pct": 34.73,
+        "dist_from_latest_top_pct": 31.35,
         "ema_falling_from_top": false
       }
     },
@@ -1175,7 +1175,7 @@
         "ema13": 2143.87,
         "ema21": 2129.91,
         "rsi": 59.2,
-        "efi": 17129283.0,
+        "efi": 17131011.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1193,15 +1193,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 2264.77,
-        "dist_pct": -1.78,
+        "ema21": 2264.74,
+        "dist_pct": -1.79,
         "prior_uptrend_pct": 67.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 2322.52,
-        "dist_to_top_pct": -4.22,
+        "dist_to_top_pct": -4.23,
         "latest_confirmed_top": 2322.52,
-        "dist_from_latest_top_pct": -4.22,
+        "dist_from_latest_top_pct": -4.23,
         "ema_falling_from_top": true
       }
     },
@@ -1231,15 +1231,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 1531.48,
-        "dist_pct": -9.4,
+        "ema21": 1531.01,
+        "dist_pct": -9.71,
         "prior_uptrend_pct": 17.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1655.31,
-        "dist_to_top_pct": -16.17,
+        "dist_to_top_pct": -16.49,
         "latest_confirmed_top": 1620.22,
-        "dist_from_latest_top_pct": -14.36,
+        "dist_from_latest_top_pct": -14.68,
         "ema_falling_from_top": true
       }
     },
@@ -1251,7 +1251,7 @@
         "ema13": 241.44,
         "ema21": 237.52,
         "rsi": 67.2,
-        "efi": 28178387.0,
+        "efi": 28179049.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1269,15 +1269,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 198.63,
-        "dist_pct": 27.15,
+        "ema21": 198.31,
+        "dist_pct": 25.57,
         "prior_uptrend_pct": 42.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 191.0,
-        "dist_to_top_pct": 32.23,
+        "dist_to_top_pct": 30.37,
         "latest_confirmed_top": 191.0,
-        "dist_from_latest_top_pct": 32.23,
+        "dist_from_latest_top_pct": 30.37,
         "ema_falling_from_top": false
       }
     },
@@ -1289,7 +1289,7 @@
         "ema13": 177.1,
         "ema21": 172.15,
         "rsi": 69.0,
-        "efi": 127817454.0,
+        "efi": 127822258.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1317,7 +1317,7 @@
         "ema13": 590.24,
         "ema21": 595.77,
         "rsi": 37.6,
-        "efi": -7144264.0,
+        "efi": -7145821.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1335,15 +1335,15 @@
         "stage": "Below 50/100 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 519.32,
-        "dist_pct": 5.9,
+        "ema21": 518.52,
+        "dist_pct": 4.35,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 499.15,
-        "dist_to_top_pct": 10.18,
+        "dist_to_top_pct": 8.4,
         "latest_confirmed_top": 473.29,
-        "dist_from_latest_top_pct": 16.2,
+        "dist_from_latest_top_pct": 14.33,
         "ema_falling_from_top": false
       }
     },
@@ -1355,7 +1355,7 @@
         "ema13": 58.23,
         "ema21": 59.39,
         "rsi": 34.6,
-        "efi": -2139721.0,
+        "efi": -2139705.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1373,15 +1373,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 60.27,
-        "dist_pct": -7.39,
+        "ema21": 60.21,
+        "dist_pct": -8.34,
         "prior_uptrend_pct": 75.0,
         "signal": "Broke below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 61.63,
-        "dist_to_top_pct": -9.43,
+        "dist_to_top_pct": -10.45,
         "latest_confirmed_top": 61.63,
-        "dist_from_latest_top_pct": -9.43,
+        "dist_from_latest_top_pct": -10.45,
         "ema_falling_from_top": true
       }
     },
@@ -1393,7 +1393,7 @@
         "ema13": 364.08,
         "ema21": 351.49,
         "rsi": 75.1,
-        "efi": 96519916.0,
+        "efi": 96530466.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1411,15 +1411,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 288.16,
-        "dist_pct": 36.56,
+        "ema21": 287.79,
+        "dist_pct": 35.32,
         "prior_uptrend_pct": 75.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 241.91,
-        "dist_to_top_pct": 62.67,
+        "dist_to_top_pct": 60.99,
         "latest_confirmed_top": 239.78,
-        "dist_from_latest_top_pct": 64.11,
+        "dist_from_latest_top_pct": 62.42,
         "ema_falling_from_top": false
       }
     },
@@ -1449,15 +1449,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 223.5,
-        "dist_pct": -3.57,
+        "ema21": 223.47,
+        "dist_pct": -3.71,
         "prior_uptrend_pct": 42.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 689.53,
-        "dist_to_top_pct": -68.74,
+        "dist_to_top_pct": -68.79,
         "latest_confirmed_top": 224.34,
-        "dist_from_latest_top_pct": -3.93,
+        "dist_from_latest_top_pct": -4.08,
         "ema_falling_from_top": true
       }
     },
@@ -1469,7 +1469,7 @@
         "ema13": 167.61,
         "ema21": 167.54,
         "rsi": 41.9,
-        "efi": -3014667.0,
+        "efi": -3016410.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1487,15 +1487,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 172.08,
-        "dist_pct": -6.15,
+        "ema21": 171.68,
+        "dist_pct": -8.46,
         "prior_uptrend_pct": 42.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 523.0,
-        "dist_to_top_pct": -69.12,
+        "dist_to_top_pct": -69.95,
         "latest_confirmed_top": 175.43,
-        "dist_from_latest_top_pct": -7.94,
+        "dist_from_latest_top_pct": -10.42,
         "ema_falling_from_top": true
       }
     },
@@ -1507,7 +1507,7 @@
         "ema13": 6688.66,
         "ema21": 6623.62,
         "rsi": 55.1,
-        "efi": 39165801.0,
+        "efi": 39165848.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1525,15 +1525,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 6734.97,
-        "dist_pct": 0.53,
+        "ema21": 6733.06,
+        "dist_pct": 0.25,
         "prior_uptrend_pct": 75.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 6823.04,
-        "dist_to_top_pct": -0.76,
+        "dist_to_top_pct": -1.07,
         "latest_confirmed_top": 6823.04,
-        "dist_from_latest_top_pct": -0.76,
+        "dist_from_latest_top_pct": -1.07,
         "ema_falling_from_top": false
       }
     },
@@ -1545,7 +1545,7 @@
         "ema13": 257.72,
         "ema21": 254.72,
         "rsi": 57.2,
-        "efi": 85761860.0,
+        "efi": 85761914.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1563,15 +1563,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 271.78,
-        "dist_pct": -2.6,
+        "ema21": 271.46,
+        "dist_pct": -3.78,
         "prior_uptrend_pct": 42.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 286.65,
-        "dist_to_top_pct": -7.66,
+        "dist_to_top_pct": -8.88,
         "latest_confirmed_top": 285.45,
-        "dist_from_latest_top_pct": -7.27,
+        "dist_from_latest_top_pct": -8.49,
         "ema_falling_from_top": true
       }
     },
@@ -1583,7 +1583,7 @@
         "ema13": 4263.96,
         "ema21": 4213.43,
         "rsi": 60.4,
-        "efi": 55141459.0,
+        "efi": 55141640.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1601,15 +1601,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 3544.7,
-        "dist_pct": 24.83,
+        "ema21": 3543.33,
+        "dist_pct": 24.46,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 2266.36,
-        "dist_to_top_pct": 95.25,
+        "dist_to_top_pct": 94.58,
         "latest_confirmed_top": 2266.36,
-        "dist_from_latest_top_pct": 95.25,
+        "dist_from_latest_top_pct": 94.58,
         "ema_falling_from_top": false
       }
     },
@@ -1621,7 +1621,7 @@
         "ema13": 2863.58,
         "ema21": 2948.32,
         "rsi": 46.9,
-        "efi": 19712221.0,
+        "efi": 19756681.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1639,15 +1639,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 3874.79,
-        "dist_pct": -24.12,
+        "ema21": 3857.24,
+        "dist_pct": -28.78,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 5147.85,
-        "dist_to_top_pct": -42.89,
+        "dist_to_top_pct": -46.64,
         "latest_confirmed_top": 5147.85,
-        "dist_from_latest_top_pct": -42.89,
+        "dist_from_latest_top_pct": -46.64,
         "ema_falling_from_top": true
       }
     },
@@ -1659,7 +1659,7 @@
         "ema13": 233.05,
         "ema21": 231.68,
         "rsi": 45.9,
-        "efi": -4142408.0,
+        "efi": -4145328.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1677,15 +1677,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 193.27,
-        "dist_pct": 16.63,
+        "ema21": 192.09,
+        "dist_pct": 10.62,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 143.49,
-        "dist_to_top_pct": 57.09,
+        "dist_to_top_pct": 48.1,
         "latest_confirmed_top": 116.57,
-        "dist_from_latest_top_pct": 93.36,
+        "dist_from_latest_top_pct": 82.3,
         "ema_falling_from_top": false
       }
     },
@@ -1697,7 +1697,7 @@
         "ema13": 76.31,
         "ema21": 76.48,
         "rsi": 43.2,
-        "efi": -974533.0,
+        "efi": -974568.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1715,15 +1715,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 88.56,
-        "dist_pct": -15.77,
+        "ema21": 88.51,
+        "dist_pct": -16.39,
         "prior_uptrend_pct": 25.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 97.8,
-        "dist_to_top_pct": -23.73,
+        "dist_to_top_pct": -24.34,
         "latest_confirmed_top": 96.13,
-        "dist_from_latest_top_pct": -22.4,
+        "dist_from_latest_top_pct": -23.02,
         "ema_falling_from_top": true
       }
     },
@@ -1735,7 +1735,7 @@
         "ema13": 20909.0,
         "ema21": 20230.38,
         "rsi": 81.6,
-        "efi": 67359347.0,
+        "efi": 67360350.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1753,15 +1753,15 @@
         "stage": "Stage 4 \u2014 above 20/50/100/200 SMA, RSI/MACD/volume confirmed"
       },
       "monthly": {
-        "ema21": 17241.58,
-        "dist_pct": 32.93,
+        "ema21": 17243.86,
+        "dist_pct": 33.06,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1241.5,
-        "dist_to_top_pct": 1746.15,
+        "dist_to_top_pct": 1748.17,
         "latest_confirmed_top": 1241.5,
-        "dist_from_latest_top_pct": 1746.15,
+        "dist_from_latest_top_pct": 1748.17,
         "ema_falling_from_top": false
       }
     },
@@ -1773,7 +1773,7 @@
         "ema13": 1006.34,
         "ema21": 1032.47,
         "rsi": 32.2,
-        "efi": -3334915.0,
+        "efi": -3334924.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1791,15 +1791,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 1220.86,
-        "dist_pct": -21.38,
+        "ema21": 1218.97,
+        "dist_pct": -22.97,
         "prior_uptrend_pct": 67.0,
         "signal": "Broke below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1301.1,
-        "dist_to_top_pct": -26.23,
+        "dist_to_top_pct": -27.83,
         "latest_confirmed_top": 1301.1,
-        "dist_from_latest_top_pct": -26.23,
+        "dist_from_latest_top_pct": -27.83,
         "ema_falling_from_top": true
       }
     },
@@ -1811,7 +1811,7 @@
         "ema13": 1077.28,
         "ema21": 1058.66,
         "rsi": 64.3,
-        "efi": 11263150.0,
+        "efi": 11263126.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1829,15 +1829,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 930.14,
-        "dist_pct": 20.66,
+        "ema21": 929.87,
+        "dist_pct": 20.37,
         "prior_uptrend_pct": 42.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 996.74,
-        "dist_to_top_pct": 12.6,
+        "dist_to_top_pct": 12.3,
         "latest_confirmed_top": 971.87,
-        "dist_from_latest_top_pct": 15.48,
+        "dist_from_latest_top_pct": 15.17,
         "ema_falling_from_top": false
       }
     },
@@ -1867,15 +1867,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 1554.82,
-        "dist_pct": 4.04,
+        "ema21": 1554.6,
+        "dist_pct": 3.89,
         "prior_uptrend_pct": 33.0,
-        "signal": "Extended above EMA21",
+        "signal": "Neutral",
         "direction": null,
         "highest_confirmed_top": 1644.68,
-        "dist_to_top_pct": -1.65,
+        "dist_to_top_pct": -1.8,
         "latest_confirmed_top": 1563.09,
-        "dist_from_latest_top_pct": 3.49,
+        "dist_from_latest_top_pct": 3.33,
         "ema_falling_from_top": false
       }
     },
@@ -1905,15 +1905,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 622.68,
-        "dist_pct": -1.67,
+        "ema21": 621.77,
+        "dist_pct": -3.14,
         "prior_uptrend_pct": 17.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 765.34,
-        "dist_to_top_pct": -20.0,
+        "dist_to_top_pct": -21.31,
         "latest_confirmed_top": 623.72,
-        "dist_from_latest_top_pct": -1.84,
+        "dist_from_latest_top_pct": -3.44,
         "ema_falling_from_top": true
       }
     },
@@ -1925,7 +1925,7 @@
         "ema13": 453.0,
         "ema21": 460.31,
         "rsi": 39.3,
-        "efi": 941682.0,
+        "efi": 941420.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1943,15 +1943,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 514.49,
-        "dist_pct": -12.94,
+        "ema21": 514.48,
+        "dist_pct": -12.96,
         "prior_uptrend_pct": 58.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 536.67,
-        "dist_to_top_pct": -16.54,
+        "dist_to_top_pct": -16.56,
         "latest_confirmed_top": 536.67,
-        "dist_from_latest_top_pct": -16.54,
+        "dist_from_latest_top_pct": -16.56,
         "ema_falling_from_top": true
       }
     },
@@ -1963,7 +1963,7 @@
         "ema13": 149.0,
         "ema21": 147.66,
         "rsi": 55.0,
-        "efi": 1437008.0,
+        "efi": 1436901.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1981,15 +1981,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 167.76,
-        "dist_pct": -10.76,
+        "ema21": 167.52,
+        "dist_pct": -12.19,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 219.75,
-        "dist_to_top_pct": -31.87,
+        "dist_to_top_pct": -33.06,
         "latest_confirmed_top": 203.63,
-        "dist_from_latest_top_pct": -26.48,
+        "dist_from_latest_top_pct": -27.77,
         "ema_falling_from_top": true
       }
     },
@@ -2001,7 +2001,7 @@
         "ema13": 44.85,
         "ema21": 44.73,
         "rsi": 46.3,
-        "efi": -7365594.0,
+        "efi": -7365437.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2019,16 +2019,16 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 44.42,
-        "dist_pct": -0.97,
+        "ema21": 44.52,
+        "dist_pct": 1.3,
         "prior_uptrend_pct": 33.0,
-        "signal": "Downtrend \u2014 below EMA21",
-        "direction": "sell",
+        "signal": "Neutral",
+        "direction": null,
         "highest_confirmed_top": 47.5,
-        "dist_to_top_pct": -7.4,
-        "latest_confirmed_top": 44.47,
-        "dist_from_latest_top_pct": -1.07,
-        "ema_falling_from_top": true
+        "dist_to_top_pct": -5.06,
+        "latest_confirmed_top": 44.78,
+        "dist_from_latest_top_pct": 0.73,
+        "ema_falling_from_top": false
       }
     },
     {
@@ -2039,7 +2039,7 @@
         "ema13": 447.64,
         "ema21": 448.55,
         "rsi": 49.6,
-        "efi": -1288810.0,
+        "efi": -1288518.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -2085,15 +2085,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 905.01,
-        "dist_pct": -11.56,
+        "ema21": 904.85,
+        "dist_pct": -11.73,
         "prior_uptrend_pct": 25.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 994.01,
-        "dist_to_top_pct": -19.48,
+        "dist_to_top_pct": -19.65,
         "latest_confirmed_top": 994.01,
-        "dist_from_latest_top_pct": -19.48,
+        "dist_from_latest_top_pct": -19.65,
         "ema_falling_from_top": true
       }
     },
@@ -2105,7 +2105,7 @@
         "ema13": 1574.23,
         "ema21": 1553.72,
         "rsi": 65.5,
-        "efi": 12554689.0,
+        "efi": 12553929.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2123,15 +2123,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 1298.58,
-        "dist_pct": 26.83,
+        "ema21": 1301.92,
+        "dist_pct": 29.32,
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 920.19,
-        "dist_to_top_pct": 78.99,
+        "dist_to_top_pct": 82.97,
         "latest_confirmed_top": 898.47,
-        "dist_from_latest_top_pct": 83.31,
+        "dist_from_latest_top_pct": 87.4,
         "ema_falling_from_top": false
       }
     },
@@ -2143,7 +2143,7 @@
         "ema13": 126.5,
         "ema21": 127.27,
         "rsi": 40.9,
-        "efi": -1074608.0,
+        "efi": -1074794.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2161,15 +2161,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 144.58,
-        "dist_pct": -13.9,
+        "ema21": 144.59,
+        "dist_pct": -13.86,
         "prior_uptrend_pct": 50.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 153.35,
-        "dist_to_top_pct": -18.82,
+        "dist_to_top_pct": -18.78,
         "latest_confirmed_top": 153.35,
-        "dist_from_latest_top_pct": -18.82,
+        "dist_from_latest_top_pct": -18.78,
         "ema_falling_from_top": true
       }
     },
@@ -2181,7 +2181,7 @@
         "ema13": 761.28,
         "ema21": 769.06,
         "rsi": 41.7,
-        "efi": 1847954.0,
+        "efi": 1848134.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2199,15 +2199,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 715.22,
-        "dist_pct": 3.77,
+        "ema21": 714.23,
+        "dist_pct": 2.39,
         "prior_uptrend_pct": 83.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 695.19,
-        "dist_to_top_pct": 6.75,
+        "dist_to_top_pct": 5.19,
         "latest_confirmed_top": 695.19,
-        "dist_from_latest_top_pct": 6.75,
+        "dist_from_latest_top_pct": 5.19,
         "ema_falling_from_top": false
       }
     },
@@ -2219,7 +2219,7 @@
         "ema13": 167.39,
         "ema21": 166.49,
         "rsi": 59.5,
-        "efi": 10142161.0,
+        "efi": 10142497.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2247,7 +2247,7 @@
         "ema13": 190.3,
         "ema21": 190.8,
         "rsi": 46.7,
-        "efi": 51381.0,
+        "efi": 51384.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2265,15 +2265,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 182.73,
-        "dist_pct": 4.03,
+        "ema21": 182.69,
+        "dist_pct": 3.81,
         "prior_uptrend_pct": 67.0,
-        "signal": "Extended above EMA21",
-        "direction": null,
+        "signal": "Pullback \u2014 testing EMA21",
+        "direction": "buy",
         "highest_confirmed_top": 179.82,
-        "dist_to_top_pct": 5.72,
+        "dist_to_top_pct": 5.47,
         "latest_confirmed_top": 177.99,
-        "dist_from_latest_top_pct": 6.8,
+        "dist_from_latest_top_pct": 6.55,
         "ema_falling_from_top": false
       }
     },
@@ -2285,7 +2285,7 @@
         "ema13": 282.83,
         "ema21": 283.71,
         "rsi": 52.9,
-        "efi": 8206172.0,
+        "efi": 8206440.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2303,15 +2303,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 277.42,
-        "dist_pct": 3.69,
+        "ema21": 277.84,
+        "dist_pct": 5.19,
         "prior_uptrend_pct": 42.0,
-        "signal": "Neutral",
+        "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 305.28,
-        "dist_to_top_pct": -5.78,
+        "dist_to_top_pct": -4.27,
         "latest_confirmed_top": 277.74,
-        "dist_from_latest_top_pct": 3.57,
+        "dist_from_latest_top_pct": 5.22,
         "ema_falling_from_top": false
       }
     },
@@ -2323,7 +2323,7 @@
         "ema13": 724.89,
         "ema21": 719.33,
         "rsi": 52.2,
-        "efi": 3018080.0,
+        "efi": 3018086.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2341,15 +2341,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 721.49,
-        "dist_pct": 0.07,
+        "ema21": 722.63,
+        "dist_pct": 1.66,
         "prior_uptrend_pct": 58.0,
         "signal": "Neutral",
         "direction": null,
         "highest_confirmed_top": 732.86,
-        "dist_to_top_pct": -1.48,
+        "dist_to_top_pct": 0.24,
         "latest_confirmed_top": 732.86,
-        "dist_from_latest_top_pct": -1.48,
+        "dist_from_latest_top_pct": 0.24,
         "ema_falling_from_top": false
       }
     },
@@ -2361,7 +2361,7 @@
         "ema13": 468.2,
         "ema21": 473.7,
         "rsi": 50.2,
-        "efi": 20310144.0,
+        "efi": 20310202.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2379,15 +2379,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 539.84,
-        "dist_pct": -11.31,
+        "ema21": 539.91,
+        "dist_pct": -11.17,
         "prior_uptrend_pct": 42.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 565.5,
-        "dist_to_top_pct": -15.33,
+        "dist_to_top_pct": -15.19,
         "latest_confirmed_top": 565.5,
-        "dist_from_latest_top_pct": -15.33,
+        "dist_from_latest_top_pct": -15.19,
         "ema_falling_from_top": true
       }
     },
@@ -2399,7 +2399,7 @@
         "ema13": 466.04,
         "ema21": 463.95,
         "rsi": 50.8,
-        "efi": 655571.0,
+        "efi": 655565.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2417,15 +2417,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 473.33,
-        "dist_pct": -1.56,
+        "ema21": 472.61,
+        "dist_pct": -3.07,
         "prior_uptrend_pct": 83.0,
         "signal": "Pullback \u2014 testing EMA21",
         "direction": "buy",
         "highest_confirmed_top": 478.16,
-        "dist_to_top_pct": -2.55,
+        "dist_to_top_pct": -4.2,
         "latest_confirmed_top": 478.16,
-        "dist_from_latest_top_pct": -2.55,
+        "dist_from_latest_top_pct": -4.2,
         "ema_falling_from_top": true
       }
     },
@@ -2437,7 +2437,7 @@
         "ema13": 461.62,
         "ema21": 463.02,
         "rsi": 46.3,
-        "efi": 9865997.0,
+        "efi": 9865972.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2455,15 +2455,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 489.16,
-        "dist_pct": -6.33,
+        "ema21": 488.68,
+        "dist_pct": -7.33,
         "prior_uptrend_pct": 83.0,
         "signal": "Broke below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 503.58,
-        "dist_to_top_pct": -9.01,
+        "dist_to_top_pct": -10.07,
         "latest_confirmed_top": 503.58,
-        "dist_from_latest_top_pct": -9.01,
+        "dist_from_latest_top_pct": -10.07,
         "ema_falling_from_top": true
       }
     },
@@ -2475,7 +2475,7 @@
         "ema13": 449.73,
         "ema21": 452.32,
         "rsi": 53.4,
-        "efi": 3080135.0,
+        "efi": 3080249.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2493,16 +2493,16 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 459.45,
-        "dist_pct": 0.25,
+        "ema21": 458.4,
+        "dist_pct": -2.03,
         "prior_uptrend_pct": 50.0,
-        "signal": "Neutral",
-        "direction": null,
+        "signal": "Downtrend \u2014 below EMA21",
+        "direction": "sell",
         "highest_confirmed_top": 796.55,
-        "dist_to_top_pct": -42.18,
+        "dist_to_top_pct": -43.62,
         "latest_confirmed_top": 464.27,
-        "dist_from_latest_top_pct": -0.79,
-        "ema_falling_from_top": false
+        "dist_from_latest_top_pct": -3.27,
+        "ema_falling_from_top": true
       }
     },
     {
@@ -2513,7 +2513,7 @@
         "ema13": 31.54,
         "ema21": 32.31,
         "rsi": 29.5,
-        "efi": -14787210.0,
+        "efi": -14790472.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2531,8 +2531,8 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 43.82,
-        "dist_pct": -34.18,
+        "ema21": 44.3,
+        "dist_pct": -23.0,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
@@ -2551,7 +2551,7 @@
         "ema13": 485.95,
         "ema21": 477.83,
         "rsi": 67.3,
-        "efi": 94160551.0,
+        "efi": 94168969.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2569,15 +2569,15 @@
         "stage": "Stage 4 \u2014 above 20/50/100/200 SMA, RSI/MACD/volume confirmed"
       },
       "monthly": {
-        "ema21": 576.77,
-        "dist_pct": -9.76,
+        "ema21": 576.33,
+        "dist_pct": -10.54,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 956.85,
-        "dist_to_top_pct": -45.61,
+        "dist_to_top_pct": -46.11,
         "latest_confirmed_top": 956.85,
-        "dist_from_latest_top_pct": -45.61,
+        "dist_from_latest_top_pct": -46.11,
         "ema_falling_from_top": true
       }
     },
@@ -2607,15 +2607,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 1292.47,
-        "dist_pct": 17.05,
+        "ema21": 1293.27,
+        "dist_pct": 17.65,
         "prior_uptrend_pct": 67.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1263.77,
-        "dist_to_top_pct": 19.71,
+        "dist_to_top_pct": 20.39,
         "latest_confirmed_top": 1263.77,
-        "dist_from_latest_top_pct": 19.71,
+        "dist_from_latest_top_pct": 20.39,
         "ema_falling_from_top": false
       }
     },
@@ -2627,7 +2627,7 @@
         "ema13": 125.56,
         "ema21": 125.34,
         "rsi": 47.1,
-        "efi": 2553003.0,
+        "efi": 2552318.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -2645,15 +2645,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 135.49,
-        "dist_pct": -8.7,
+        "ema21": 135.67,
+        "dist_pct": -7.41,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 176.28,
-        "dist_to_top_pct": -29.82,
+        "dist_to_top_pct": -28.74,
         "latest_confirmed_top": 169.95,
-        "dist_from_latest_top_pct": -27.21,
+        "dist_from_latest_top_pct": -26.09,
         "ema_falling_from_top": true
       }
     },
@@ -2665,7 +2665,7 @@
         "ema13": 2217.97,
         "ema21": 2158.53,
         "rsi": 70.9,
-        "efi": 251252583.0,
+        "efi": 251252149.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2683,15 +2683,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 1903.03,
-        "dist_pct": 24.75,
+        "ema21": 1901.36,
+        "dist_pct": 23.89,
         "prior_uptrend_pct": 50.0,
         "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 1803.99,
-        "dist_to_top_pct": 31.6,
+        "dist_to_top_pct": 30.58,
         "latest_confirmed_top": 1754.45,
-        "dist_from_latest_top_pct": 35.31,
+        "dist_from_latest_top_pct": 34.26,
         "ema_falling_from_top": false
       }
     },
@@ -2703,7 +2703,7 @@
         "ema13": 126.72,
         "ema21": 125.09,
         "rsi": 56.6,
-        "efi": 32919253.0,
+        "efi": 32917266.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2749,15 +2749,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 422.87,
-        "dist_pct": -15.87,
+        "ema21": 422.63,
+        "dist_pct": -16.44,
         "prior_uptrend_pct": 17.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 472.42,
-        "dist_to_top_pct": -24.7,
+        "dist_to_top_pct": -25.25,
         "latest_confirmed_top": 455.69,
-        "dist_from_latest_top_pct": -21.93,
+        "dist_from_latest_top_pct": -22.5,
         "ema_falling_from_top": true
       }
     },
@@ -2769,7 +2769,7 @@
         "ema13": 212.79,
         "ema21": 212.61,
         "rsi": 53.0,
-        "efi": 2651901.0,
+        "efi": 2652651.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2787,15 +2787,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 237.93,
-        "dist_pct": -9.43,
+        "ema21": 238.03,
+        "dist_pct": -8.99,
         "prior_uptrend_pct": 58.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 464.46,
-        "dist_to_top_pct": -53.6,
+        "dist_to_top_pct": -53.36,
         "latest_confirmed_top": 252.78,
-        "dist_from_latest_top_pct": -14.75,
+        "dist_from_latest_top_pct": -14.3,
         "ema_falling_from_top": true
       }
     },
@@ -2825,15 +2825,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 931.94,
-        "dist_pct": 2.58,
+        "ema21": 934.31,
+        "dist_pct": 5.1,
         "prior_uptrend_pct": 33.0,
-        "signal": "Neutral",
+        "signal": "Extended above EMA21",
         "direction": null,
         "highest_confirmed_top": 974.74,
-        "dist_to_top_pct": -1.93,
+        "dist_to_top_pct": 0.75,
         "latest_confirmed_top": 941.04,
-        "dist_from_latest_top_pct": 1.58,
+        "dist_from_latest_top_pct": 4.35,
         "ema_falling_from_top": false
       }
     },
@@ -2845,7 +2845,7 @@
         "ema13": 567.52,
         "ema21": 560.58,
         "rsi": 55.5,
-        "efi": 11069506.0,
+        "efi": 11069255.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2863,15 +2863,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 559.06,
-        "dist_pct": 1.78,
+        "ema21": 559.0,
+        "dist_pct": 1.68,
         "prior_uptrend_pct": 33.0,
         "signal": "Neutral",
         "direction": null,
         "highest_confirmed_top": 600.13,
-        "dist_to_top_pct": -5.19,
+        "dist_to_top_pct": -5.29,
         "latest_confirmed_top": 566.28,
-        "dist_from_latest_top_pct": 0.48,
+        "dist_from_latest_top_pct": 0.37,
         "ema_falling_from_top": false
       }
     },
@@ -2901,15 +2901,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 507.58,
-        "dist_pct": -10.96,
+        "ema21": 507.19,
+        "dist_pct": -11.73,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 763.08,
-        "dist_to_top_pct": -40.77,
+        "dist_to_top_pct": -41.33,
         "latest_confirmed_top": 763.08,
-        "dist_from_latest_top_pct": -40.77,
+        "dist_from_latest_top_pct": -41.33,
         "ema_falling_from_top": true
       }
     },
@@ -2921,7 +2921,7 @@
         "ema13": 655.9,
         "ema21": 646.2,
         "rsi": 54.6,
-        "efi": 47772457.0,
+        "efi": 47768814.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2939,15 +2939,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 743.67,
-        "dist_pct": -11.7,
+        "ema21": 748.44,
+        "dist_pct": -5.26,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1007.8,
-        "dist_to_top_pct": -34.84,
+        "dist_to_top_pct": -29.64,
         "latest_confirmed_top": 946.21,
-        "dist_from_latest_top_pct": -30.6,
+        "dist_from_latest_top_pct": -25.06,
         "ema_falling_from_top": true
       }
     },
@@ -2959,7 +2959,7 @@
         "ema13": 733.31,
         "ema21": 733.93,
         "rsi": 45.6,
-        "efi": 791825.0,
+        "efi": 791298.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2977,15 +2977,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 850.65,
-        "dist_pct": -14.71,
+        "ema21": 849.97,
+        "dist_pct": -15.51,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1048.4,
-        "dist_to_top_pct": -30.79,
+        "dist_to_top_pct": -31.5,
         "latest_confirmed_top": 1048.4,
-        "dist_from_latest_top_pct": -30.79,
+        "dist_from_latest_top_pct": -31.5,
         "ema_falling_from_top": true
       }
     },
@@ -2997,7 +2997,7 @@
         "ema13": 405.33,
         "ema21": 416.63,
         "rsi": 27.5,
-        "efi": -4101893.0,
+        "efi": -4101896.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3015,15 +3015,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 515.0,
-        "dist_pct": -27.0,
+        "ema21": 514.53,
+        "dist_pct": -27.93,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 721.63,
-        "dist_to_top_pct": -47.9,
+        "dist_to_top_pct": -48.62,
         "latest_confirmed_top": 721.63,
-        "dist_from_latest_top_pct": -47.9,
+        "dist_from_latest_top_pct": -48.62,
         "ema_falling_from_top": true
       }
     },
@@ -3035,7 +3035,7 @@
         "ema13": 210.4,
         "ema21": 210.69,
         "rsi": 36.3,
-        "efi": -73788902.0,
+        "efi": -73825907.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3053,15 +3053,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 257.69,
-        "dist_pct": -24.88,
+        "ema21": 257.55,
+        "dist_pct": -25.45,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 374.05,
-        "dist_to_top_pct": -48.25,
+        "dist_to_top_pct": -48.67,
         "latest_confirmed_top": 358.27,
-        "dist_from_latest_top_pct": -45.97,
+        "dist_from_latest_top_pct": -46.41,
         "ema_falling_from_top": true
       }
     },
@@ -3073,7 +3073,7 @@
         "ema13": 806.66,
         "ema21": 805.81,
         "rsi": 54.4,
-        "efi": 1900164.0,
+        "efi": 1900273.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3091,15 +3091,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 897.5,
-        "dist_pct": -9.58,
+        "ema21": 897.41,
+        "dist_pct": -9.68,
         "prior_uptrend_pct": 33.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1089.94,
-        "dist_to_top_pct": -25.54,
+        "dist_to_top_pct": -25.63,
         "latest_confirmed_top": 957.01,
-        "dist_from_latest_top_pct": -15.2,
+        "dist_from_latest_top_pct": -15.3,
         "ema_falling_from_top": true
       }
     },
@@ -3111,7 +3111,7 @@
         "ema13": 476.81,
         "ema21": 484.02,
         "rsi": 35.5,
-        "efi": -201187.0,
+        "efi": -201101.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3129,15 +3129,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 595.15,
-        "dist_pct": -21.02,
+        "ema21": 594.73,
+        "dist_pct": -21.74,
         "prior_uptrend_pct": 17.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 764.93,
-        "dist_to_top_pct": -38.55,
+        "dist_to_top_pct": -39.15,
         "latest_confirmed_top": 647.2,
-        "dist_from_latest_top_pct": -27.37,
+        "dist_from_latest_top_pct": -28.08,
         "ema_falling_from_top": true
       }
     },
@@ -3149,7 +3149,7 @@
         "ema13": 185.46,
         "ema21": 188.07,
         "rsi": 39.6,
-        "efi": 3296048.0,
+        "efi": 3296114.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3167,15 +3167,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 248.51,
-        "dist_pct": -26.74,
+        "ema21": 248.2,
+        "dist_pct": -28.03,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 306.0,
-        "dist_to_top_pct": -40.51,
+        "dist_to_top_pct": -41.63,
         "latest_confirmed_top": 306.0,
-        "dist_from_latest_top_pct": -40.51,
+        "dist_from_latest_top_pct": -41.63,
         "ema_falling_from_top": true
       }
     },
@@ -3187,7 +3187,7 @@
         "ema13": 55.32,
         "ema21": 57.17,
         "rsi": 31.7,
-        "efi": -12939888.0,
+        "efi": -12941384.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3205,15 +3205,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 96.61,
-        "dist_pct": -45.66,
+        "ema21": 96.56,
+        "dist_pct": -46.25,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 153.28,
-        "dist_to_top_pct": -65.75,
+        "dist_to_top_pct": -66.14,
         "latest_confirmed_top": 151.06,
-        "dist_from_latest_top_pct": -65.24,
+        "dist_from_latest_top_pct": -65.64,
         "ema_falling_from_top": true
       }
     },
@@ -3225,7 +3225,7 @@
         "ema13": 111.04,
         "ema21": 111.59,
         "rsi": 44.3,
-        "efi": -412254.0,
+        "efi": -412231.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3243,15 +3243,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 120.44,
-        "dist_pct": -8.64,
+        "ema21": 120.27,
+        "dist_pct": -10.03,
         "prior_uptrend_pct": 50.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 124.33,
-        "dist_to_top_pct": -11.5,
+        "dist_to_top_pct": -12.96,
         "latest_confirmed_top": 124.17,
-        "dist_from_latest_top_pct": -11.39,
+        "dist_from_latest_top_pct": -12.85,
         "ema_falling_from_top": true
       }
     },
@@ -3281,15 +3281,15 @@
         "stage": "Stage 3 \u2014 above 50/100/200 SMA"
       },
       "monthly": {
-        "ema21": 910.87,
-        "dist_pct": -5.72,
+        "ema21": 911.67,
+        "dist_pct": -4.84,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 1150.55,
-        "dist_to_top_pct": -25.36,
+        "dist_to_top_pct": -24.6,
         "latest_confirmed_top": 1150.55,
-        "dist_from_latest_top_pct": -25.36,
+        "dist_from_latest_top_pct": -24.6,
         "ema_falling_from_top": true
       }
     },
@@ -3301,7 +3301,7 @@
         "ema13": 108.6,
         "ema21": 108.06,
         "rsi": 52.1,
-        "efi": 1330175.0,
+        "efi": 1330699.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3319,15 +3319,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 138.23,
-        "dist_pct": -21.25,
+        "ema21": 138.11,
+        "dist_pct": -22.11,
         "prior_uptrend_pct": 8.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 187.87,
-        "dist_to_top_pct": -42.06,
+        "dist_to_top_pct": -42.74,
         "latest_confirmed_top": 174.58,
-        "dist_from_latest_top_pct": -37.65,
+        "dist_from_latest_top_pct": -38.38,
         "ema_falling_from_top": true
       }
     },
@@ -3339,7 +3339,7 @@
         "ema13": 302.18,
         "ema21": 311.01,
         "rsi": 30.6,
-        "efi": -591451.0,
+        "efi": -591786.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3357,15 +3357,15 @@
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
       },
       "monthly": {
-        "ema21": 536.89,
-        "dist_pct": -45.93,
+        "ema21": 536.3,
+        "dist_pct": -47.09,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 800.35,
-        "dist_to_top_pct": -63.73,
+        "dist_to_top_pct": -64.55,
         "latest_confirmed_top": 800.35,
-        "dist_from_latest_top_pct": -63.73,
+        "dist_from_latest_top_pct": -64.55,
         "ema_falling_from_top": true
       }
     },
@@ -3377,7 +3377,7 @@
         "ema13": 224.69,
         "ema21": 224.12,
         "rsi": 50.2,
-        "efi": 214869345.0,
+        "efi": 214868204.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3395,8 +3395,8 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 327.0,
-        "dist_pct": -31.06,
+        "ema21": 326.69,
+        "dist_pct": -32.04,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
@@ -3415,7 +3415,7 @@
         "ema13": 537.36,
         "ema21": 533.2,
         "rsi": 57.6,
-        "efi": 5792553.0,
+        "efi": 5792646.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3433,15 +3433,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 563.81,
-        "dist_pct": -2.2,
+        "ema21": 564.45,
+        "dist_pct": -1.06,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 691.48,
-        "dist_to_top_pct": -20.26,
+        "dist_to_top_pct": -19.24,
         "latest_confirmed_top": 691.48,
-        "dist_from_latest_top_pct": -20.26,
+        "dist_from_latest_top_pct": -19.24,
         "ema_falling_from_top": true
       }
     },
@@ -3453,7 +3453,7 @@
         "ema13": 810.08,
         "ema21": 813.69,
         "rsi": 46.9,
-        "efi": 189491.0,
+        "efi": 189496.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3471,15 +3471,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 995.47,
-        "dist_pct": -18.84,
+        "ema21": 995.51,
+        "dist_pct": -18.8,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 2114.95,
-        "dist_to_top_pct": -61.8,
+        "dist_to_top_pct": -61.78,
         "latest_confirmed_top": 1735.59,
-        "dist_from_latest_top_pct": -53.45,
+        "dist_from_latest_top_pct": -53.42,
         "ema_falling_from_top": true
       }
     },
@@ -3491,7 +3491,7 @@
         "ema13": 223.08,
         "ema21": 222.68,
         "rsi": 56.9,
-        "efi": 1189961.0,
+        "efi": 1191153.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3509,15 +3509,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 270.17,
-        "dist_pct": -15.22,
+        "ema21": 270.55,
+        "dist_pct": -13.8,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 349.82,
-        "dist_to_top_pct": -34.53,
+        "dist_to_top_pct": -33.33,
         "latest_confirmed_top": 349.82,
-        "dist_from_latest_top_pct": -34.53,
+        "dist_from_latest_top_pct": -33.33,
         "ema_falling_from_top": true
       }
     },
@@ -3529,7 +3529,7 @@
         "ema13": 167.52,
         "ema21": 167.46,
         "rsi": 56.6,
-        "efi": 82520095.0,
+        "efi": 82521212.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3547,15 +3547,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 274.38,
-        "dist_pct": -36.36,
+        "ema21": 274.2,
+        "dist_pct": -37.04,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 640.25,
-        "dist_to_top_pct": -72.72,
+        "dist_to_top_pct": -73.04,
         "latest_confirmed_top": 640.25,
-        "dist_from_latest_top_pct": -72.72,
+        "dist_from_latest_top_pct": -73.04,
         "ema_falling_from_top": true
       }
     },
@@ -3567,7 +3567,7 @@
         "ema13": 17.58,
         "ema21": 17.81,
         "rsi": 42.3,
-        "efi": 6217873.0,
+        "efi": 6217841.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3586,14 +3586,14 @@
       },
       "monthly": {
         "ema21": 27.44,
-        "dist_pct": -36.69,
+        "dist_pct": -36.45,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 45.65,
-        "dist_to_top_pct": -61.95,
+        "dist_to_top_pct": -61.79,
         "latest_confirmed_top": 40.64,
-        "dist_from_latest_top_pct": -57.26,
+        "dist_from_latest_top_pct": -57.09,
         "ema_falling_from_top": true
       }
     },
@@ -3623,15 +3623,15 @@
         "stage": "Mixed signals \u2014 no clear trend confirmation"
       },
       "monthly": {
-        "ema21": 346.85,
-        "dist_pct": -34.72,
+        "ema21": 348.06,
+        "dist_pct": -31.13,
         "prior_uptrend_pct": 0.0,
         "signal": "Downtrend \u2014 below EMA21",
         "direction": "sell",
         "highest_confirmed_top": 526.69,
-        "dist_to_top_pct": -57.01,
+        "dist_to_top_pct": -54.49,
         "latest_confirmed_top": 526.69,
-        "dist_from_latest_top_pct": -57.01,
+        "dist_from_latest_top_pct": -54.49,
         "ema_falling_from_top": true
       }
     }
