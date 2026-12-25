@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:16:58.671521Z",
+  "generated_at": "2026-12-25T17:14:47.799169Z",
   "results": [
     {
       "symbol": "IDBI",
@@ -9,7 +9,7 @@
         "ema13": 74.21,
         "ema21": 75.15,
         "rsi": 30.4,
-        "efi": -660521.0,
+        "efi": -660388.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -47,7 +47,7 @@
         "ema13": 265.89,
         "ema21": 263.12,
         "rsi": 57.2,
-        "efi": 20609477.0,
+        "efi": 20607809.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -75,7 +75,7 @@
         "ema13": 841.19,
         "ema21": 819.4,
         "rsi": 65.9,
-        "efi": 19978301.0,
+        "efi": 19978314.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -113,7 +113,7 @@
         "ema13": 2288.65,
         "ema21": 2291.58,
         "rsi": 49.1,
-        "efi": 4146495.0,
+        "efi": 4146232.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -151,7 +151,7 @@
         "ema13": 409.87,
         "ema21": 406.23,
         "rsi": 58.3,
-        "efi": 6494512.0,
+        "efi": 6471844.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -217,7 +217,7 @@
         "ema13": 386.61,
         "ema21": 393.76,
         "rsi": 33.7,
-        "efi": -4576626.0,
+        "efi": -4576671.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -331,7 +331,7 @@
         "ema13": 1447.95,
         "ema21": 1405.29,
         "rsi": 74.8,
-        "efi": 37897862.0,
+        "efi": 37898225.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -369,7 +369,7 @@
         "ema13": 11600.48,
         "ema21": 11278.92,
         "rsi": 70.4,
-        "efi": 9736243.0,
+        "efi": 9736340.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -392,7 +392,7 @@
         "prior_uptrend_pct": 100.0,
         "signal": "Extended above EMA21",
         "direction": null,
-        "highest_confirmed_top": 4076.26,
+        "highest_confirmed_top": 4076.25,
         "dist_to_top_pct": 194.51,
         "latest_confirmed_top": 3665.41,
         "dist_from_latest_top_pct": 227.52,
@@ -407,7 +407,7 @@
         "ema13": 525.33,
         "ema21": 517.57,
         "rsi": 59.3,
-        "efi": 2483740.0,
+        "efi": 2483732.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -445,7 +445,7 @@
         "ema13": 2019.16,
         "ema21": 2008.18,
         "rsi": 46.3,
-        "efi": -36186441.0,
+        "efi": -36186618.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -521,7 +521,7 @@
         "ema13": 143.07,
         "ema21": 141.42,
         "rsi": 54.1,
-        "efi": 19052649.0,
+        "efi": 19052079.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -587,7 +587,7 @@
         "ema13": 2303.56,
         "ema21": 2284.19,
         "rsi": 51.8,
-        "efi": 12121135.0,
+        "efi": 12121139.0,
         "signal": "Sell (anticipatory)",
         "direction": "sell",
         "pct": 60
@@ -625,7 +625,7 @@
         "ema13": 567.29,
         "ema21": 568.39,
         "rsi": 42.5,
-        "efi": 38897597.0,
+        "efi": 38897583.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -663,7 +663,7 @@
         "ema13": 323.33,
         "ema21": 331.26,
         "rsi": 34.7,
-        "efi": -18155447.0,
+        "efi": -18154011.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -701,7 +701,7 @@
         "ema13": 2097.08,
         "ema21": 2027.97,
         "rsi": 76.9,
-        "efi": 30275056.0,
+        "efi": 30275509.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -767,7 +767,7 @@
         "ema13": 620.84,
         "ema21": 609.53,
         "rsi": 70.5,
-        "efi": 2834808.0,
+        "efi": 2834809.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -805,7 +805,7 @@
         "ema13": 678.11,
         "ema21": 683.45,
         "rsi": 34.7,
-        "efi": -122384.0,
+        "efi": -122385.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -832,6 +832,44 @@
         "dist_to_top_pct": -38.67,
         "latest_confirmed_top": 726.31,
         "dist_from_latest_top_pct": -9.89,
+        "ema_falling_from_top": true
+      }
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "ltp": 260.0,
+      "short": {
+        "ema5": 254.43,
+        "ema13": 257.92,
+        "ema21": 263.45,
+        "rsi": 44.9,
+        "efi": 18010101.0,
+        "signal": "Sell (confirmed)",
+        "direction": "sell",
+        "pct": 100
+      },
+      "long": {
+        "sma20": 261.53,
+        "sma50": 285.25,
+        "sma100": 310.38,
+        "sma200": 305.23,
+        "rsi": 44.9,
+        "macd_hist": 0.74,
+        "vol_ratio": 1.28,
+        "signal": "Neutral / Wait",
+        "direction": null,
+        "stage": "Mixed signals \u2014 no clear trend confirmation"
+      },
+      "monthly": {
+        "ema21": 276.0,
+        "dist_pct": -5.8,
+        "prior_uptrend_pct": 92.0,
+        "signal": "Broke below EMA21",
+        "direction": "sell",
+        "highest_confirmed_top": 278.86,
+        "dist_to_top_pct": -6.76,
+        "latest_confirmed_top": 278.86,
+        "dist_from_latest_top_pct": -6.76,
         "ema_falling_from_top": true
       }
     },
@@ -881,7 +919,7 @@
         "ema13": 4369.56,
         "ema21": 4347.77,
         "rsi": 46.1,
-        "efi": 11749259.0,
+        "efi": 11747802.0,
         "signal": "Sell (anticipatory)",
         "direction": "sell",
         "pct": 60
@@ -919,7 +957,7 @@
         "ema13": 153.85,
         "ema21": 157.2,
         "rsi": 32.6,
-        "efi": -715091.0,
+        "efi": -715094.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -957,7 +995,7 @@
         "ema13": 1109.6,
         "ema21": 1118.64,
         "rsi": 40.2,
-        "efi": -2600355.0,
+        "efi": -2600329.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1023,7 +1061,7 @@
         "ema13": 1401.05,
         "ema21": 1402.74,
         "rsi": 42.5,
-        "efi": -4865382.0,
+        "efi": -4859525.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1061,7 +1099,7 @@
         "ema13": 22805.22,
         "ema21": 22401.32,
         "rsi": 67.3,
-        "efi": 14496132.0,
+        "efi": 14496023.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1099,7 +1137,7 @@
         "ema13": 315.49,
         "ema21": 319.24,
         "rsi": 43.3,
-        "efi": 10226316.0,
+        "efi": 10226177.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1137,7 +1175,7 @@
         "ema13": 2179.39,
         "ema21": 2173.58,
         "rsi": 48.2,
-        "efi": 3492427.0,
+        "efi": 3492310.0,
         "signal": "Sell (anticipatory)",
         "direction": "sell",
         "pct": 60
@@ -1251,7 +1289,7 @@
         "ema13": 196.22,
         "ema21": 191.17,
         "rsi": 60.5,
-        "efi": 49977236.0,
+        "efi": 49975575.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1279,7 +1317,7 @@
         "ema13": 505.63,
         "ema21": 525.19,
         "rsi": 32.9,
-        "efi": -143878910.0,
+        "efi": -143878380.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1317,7 +1355,7 @@
         "ema13": 52.48,
         "ema21": 53.97,
         "rsi": 31.4,
-        "efi": 4306652.0,
+        "efi": 4305324.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1355,7 +1393,7 @@
         "ema13": 386.1,
         "ema21": 380.44,
         "rsi": 50.5,
-        "efi": 9334743.0,
+        "efi": 9340023.0,
         "signal": "Sell (anticipatory)",
         "direction": "sell",
         "pct": 60
@@ -1393,7 +1431,7 @@
         "ema13": 231.12,
         "ema21": 232.59,
         "rsi": 42.8,
-        "efi": 117475275.0,
+        "efi": 117475099.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1431,7 +1469,7 @@
         "ema13": 154.92,
         "ema21": 157.28,
         "rsi": 40.4,
-        "efi": -6876398.0,
+        "efi": -6878302.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1469,7 +1507,7 @@
         "ema13": 6558.8,
         "ema21": 6598.25,
         "rsi": 39.4,
-        "efi": -2172119.0,
+        "efi": -2168676.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1507,7 +1545,7 @@
         "ema13": 250.93,
         "ema21": 252.17,
         "rsi": 42.4,
-        "efi": 9236488.0,
+        "efi": 9236478.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1545,7 +1583,7 @@
         "ema13": 4955.16,
         "ema21": 4790.4,
         "rsi": 72.6,
-        "efi": 168265217.0,
+        "efi": 168264260.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1583,7 +1621,7 @@
         "ema13": 2678.36,
         "ema21": 2729.9,
         "rsi": 45.0,
-        "efi": 21173076.0,
+        "efi": 21167144.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1621,7 +1659,7 @@
         "ema13": 203.56,
         "ema21": 208.87,
         "rsi": 39.5,
-        "efi": -29658530.0,
+        "efi": -29655286.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1633,7 +1671,7 @@
         "sma200": 209.23,
         "rsi": 39.5,
         "macd_hist": -1.42,
-        "vol_ratio": 0.42,
+        "vol_ratio": 0.41,
         "signal": "Strong Bearish",
         "direction": "sell",
         "stage": "Below 20/50/100/200 SMA, bearish MACD"
@@ -1659,7 +1697,7 @@
         "ema13": 73.03,
         "ema21": 73.72,
         "rsi": 39.7,
-        "efi": 1721875.0,
+        "efi": 1722097.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1697,7 +1735,7 @@
         "ema13": 25226.72,
         "ema21": 24224.73,
         "rsi": 80.4,
-        "efi": 44056934.0,
+        "efi": 44057937.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1773,7 +1811,7 @@
         "ema13": 1161.12,
         "ema21": 1143.48,
         "rsi": 56.0,
-        "efi": 2716032.0,
+        "efi": 2715562.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -1811,7 +1849,7 @@
         "ema13": 1534.32,
         "ema21": 1545.05,
         "rsi": 46.0,
-        "efi": 38442425.0,
+        "efi": 38442293.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1849,7 +1887,7 @@
         "ema13": 577.47,
         "ema21": 582.12,
         "rsi": 34.7,
-        "efi": -613410.0,
+        "efi": -613414.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -1887,7 +1925,7 @@
         "ema13": 423.07,
         "ema21": 431.86,
         "rsi": 35.2,
-        "efi": 2760802.0,
+        "efi": 2760691.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -1963,7 +2001,7 @@
         "ema13": 43.46,
         "ema21": 43.91,
         "rsi": 30.8,
-        "efi": -22691728.0,
+        "efi": -22675356.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2001,7 +2039,7 @@
         "ema13": 470.74,
         "ema21": 468.52,
         "rsi": 45.2,
-        "efi": -36492.0,
+        "efi": -36537.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2067,7 +2105,7 @@
         "ema13": 1584.35,
         "ema21": 1583.35,
         "rsi": 47.4,
-        "efi": -1043108.0,
+        "efi": -1044744.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2105,7 +2143,7 @@
         "ema13": 128.45,
         "ema21": 128.08,
         "rsi": 47.6,
-        "efi": 714247.0,
+        "efi": 714172.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -2143,7 +2181,7 @@
         "ema13": 729.67,
         "ema21": 737.83,
         "rsi": 43.3,
-        "efi": 1771716.0,
+        "efi": 1772511.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2181,7 +2219,7 @@
         "ema13": 162.61,
         "ema21": 163.69,
         "rsi": 41.4,
-        "efi": -2601719.0,
+        "efi": -2602390.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2209,7 +2247,7 @@
         "ema13": 190.69,
         "ema21": 190.87,
         "rsi": 43.0,
-        "efi": -361557.0,
+        "efi": -361563.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2247,7 +2285,7 @@
         "ema13": 295.61,
         "ema21": 293.61,
         "rsi": 50.5,
-        "efi": 1677807.0,
+        "efi": 1677767.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2285,7 +2323,7 @@
         "ema13": 734.16,
         "ema21": 732.02,
         "rsi": 46.7,
-        "efi": 4741506.0,
+        "efi": 4751271.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2323,7 +2361,7 @@
         "ema13": 480.55,
         "ema21": 477.84,
         "rsi": 58.9,
-        "efi": 4031785.0,
+        "efi": 4031793.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2399,7 +2437,7 @@
         "ema13": 438.87,
         "ema21": 442.79,
         "rsi": 57.6,
-        "efi": 199452309.0,
+        "efi": 199455789.0,
         "signal": "Buy (anticipatory)",
         "direction": "buy",
         "pct": 40
@@ -2437,7 +2475,7 @@
         "ema13": 449.11,
         "ema21": 449.59,
         "rsi": 53.1,
-        "efi": -706101.0,
+        "efi": -706086.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -2475,7 +2513,7 @@
         "ema13": 30.42,
         "ema21": 31.03,
         "rsi": 37.2,
-        "efi": 45310070.0,
+        "efi": 45308023.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2513,7 +2551,7 @@
         "ema13": 563.06,
         "ema21": 546.34,
         "rsi": 71.6,
-        "efi": 26073096.0,
+        "efi": 26073121.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2589,7 +2627,7 @@
         "ema13": 123.84,
         "ema21": 124.44,
         "rsi": 41.6,
-        "efi": 874059.0,
+        "efi": 874046.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2627,7 +2665,7 @@
         "ema13": 2374.82,
         "ema21": 2334.98,
         "rsi": 56.7,
-        "efi": 40048049.0,
+        "efi": 40048036.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -2665,7 +2703,7 @@
         "ema13": 123.75,
         "ema21": 124.02,
         "rsi": 45.6,
-        "efi": 3203739.0,
+        "efi": 3203729.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2693,7 +2731,7 @@
         "ema13": 343.21,
         "ema21": 348.76,
         "rsi": 32.6,
-        "efi": -558650.0,
+        "efi": -558132.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2731,7 +2769,7 @@
         "ema13": 210.61,
         "ema21": 211.21,
         "rsi": 46.3,
-        "efi": 1449555.0,
+        "efi": 1449590.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2769,7 +2807,7 @@
         "ema13": 984.45,
         "ema21": 976.78,
         "rsi": 48.6,
-        "efi": 1746837.0,
+        "efi": 1753951.0,
         "signal": "Sell (anticipatory)",
         "direction": "sell",
         "pct": 60
@@ -2807,7 +2845,7 @@
         "ema13": 552.79,
         "ema21": 554.74,
         "rsi": 43.1,
-        "efi": 379844.0,
+        "efi": 380673.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2845,7 +2883,7 @@
         "ema13": 441.86,
         "ema21": 441.26,
         "rsi": 53.3,
-        "efi": -1751951.0,
+        "efi": -1751933.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2883,7 +2921,7 @@
         "ema13": 663.12,
         "ema21": 663.7,
         "rsi": 41.7,
-        "efi": 8842728.0,
+        "efi": 8842533.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -2921,7 +2959,7 @@
         "ema13": 709.17,
         "ema21": 714.71,
         "rsi": 37.8,
-        "efi": -203498.0,
+        "efi": -203485.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2959,7 +2997,7 @@
         "ema13": 356.9,
         "ema21": 368.54,
         "rsi": 32.6,
-        "efi": -3094885.0,
+        "efi": -3094719.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -2997,7 +3035,7 @@
         "ema13": 213.14,
         "ema21": 211.19,
         "rsi": 54.4,
-        "efi": 27317594.0,
+        "efi": 27322327.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3009,7 +3047,7 @@
         "sma200": 240.18,
         "rsi": 54.4,
         "macd_hist": 2.13,
-        "vol_ratio": 0.31,
+        "vol_ratio": 0.3,
         "signal": "Neutral / Wait",
         "direction": null,
         "stage": "Mixed signals \u2014 no clear trend confirmation"
@@ -3035,7 +3073,7 @@
         "ema13": 841.47,
         "ema21": 832.91,
         "rsi": 60.8,
-        "efi": 28056037.0,
+        "efi": 28056078.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3073,7 +3111,7 @@
         "ema13": 455.81,
         "ema21": 460.98,
         "rsi": 54.8,
-        "efi": 159810269.0,
+        "efi": 159808251.0,
         "signal": "Buy (anticipatory)",
         "direction": "buy",
         "pct": 40
@@ -3111,7 +3149,7 @@
         "ema13": 165.99,
         "ema21": 170.5,
         "rsi": 39.1,
-        "efi": 3412877.0,
+        "efi": 3413877.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3149,7 +3187,7 @@
         "ema13": 50.81,
         "ema21": 51.93,
         "rsi": 49.5,
-        "efi": 17439603.0,
+        "efi": 17431005.0,
         "signal": "Buy (anticipatory)",
         "direction": "buy",
         "pct": 40
@@ -3187,7 +3225,7 @@
         "ema13": 108.39,
         "ema21": 109.04,
         "rsi": 37.5,
-        "efi": -479422.0,
+        "efi": -479458.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3225,7 +3263,7 @@
         "ema13": 837.71,
         "ema21": 836.89,
         "rsi": 45.3,
-        "efi": -1236073.0,
+        "efi": -1236083.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3263,7 +3301,7 @@
         "ema13": 106.69,
         "ema21": 106.93,
         "rsi": 47.4,
-        "efi": 6171017.0,
+        "efi": 6170958.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3301,7 +3339,7 @@
         "ema13": 303.61,
         "ema21": 304.5,
         "rsi": 52.0,
-        "efi": 20644632.0,
+        "efi": 20644281.0,
         "signal": "Buy (confirmed)",
         "direction": "buy",
         "pct": 100
@@ -3377,7 +3415,7 @@
         "ema13": 559.8,
         "ema21": 557.44,
         "rsi": 47.9,
-        "efi": 846420.0,
+        "efi": 846421.0,
         "signal": "Sell (confirmed)",
         "direction": "sell",
         "pct": 100
@@ -3415,7 +3453,7 @@
         "ema13": 785.84,
         "ema21": 794.69,
         "rsi": 30.4,
-        "efi": -1094369.0,
+        "efi": -1094368.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3446,6 +3484,44 @@
       }
     },
     {
+      "symbol": "BLS",
+      "ltp": 276.47,
+      "short": {
+        "ema5": 278.04,
+        "ema13": 263.84,
+        "ema21": 254.03,
+        "rsi": 65.3,
+        "efi": 133596465.0,
+        "signal": "Strong Buy",
+        "direction": "buy",
+        "pct": 100
+      },
+      "long": {
+        "sma20": 247.59,
+        "sma50": 231.52,
+        "sma100": 235.57,
+        "sma200": 247.65,
+        "rsi": 65.3,
+        "macd_hist": 4.29,
+        "vol_ratio": 0.36,
+        "signal": "Bullish",
+        "direction": "buy",
+        "stage": "Stage 3 \u2014 above 50/100/200 SMA"
+      },
+      "monthly": {
+        "ema21": 274.48,
+        "dist_pct": 0.72,
+        "prior_uptrend_pct": 0.0,
+        "signal": "Neutral",
+        "direction": null,
+        "highest_confirmed_top": 349.82,
+        "dist_to_top_pct": -20.97,
+        "latest_confirmed_top": 349.82,
+        "dist_from_latest_top_pct": -20.97,
+        "ema_falling_from_top": false
+      }
+    },
+    {
       "symbol": "FIRSTCRY",
       "ltp": 171.86,
       "short": {
@@ -3453,7 +3529,7 @@
         "ema13": 165.42,
         "ema21": 165.38,
         "rsi": 58.2,
-        "efi": 12812878.0,
+        "efi": 12812883.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3491,7 +3567,7 @@
         "ema13": 16.02,
         "ema21": 16.42,
         "rsi": 26.4,
-        "efi": -663859.0,
+        "efi": -663892.0,
         "signal": "Strong Sell",
         "direction": "sell",
         "pct": 100
@@ -3529,7 +3605,7 @@
         "ema13": 263.49,
         "ema21": 258.81,
         "rsi": 58.6,
-        "efi": 6898956.0,
+        "efi": 6898962.0,
         "signal": "Strong Buy",
         "direction": "buy",
         "pct": 100
@@ -3560,14 +3636,5 @@
       }
     }
   ],
-  "errors": [
-    {
-      "symbol": "MANAPPURAM",
-      "error": "single positional indexer is out-of-bounds"
-    },
-    {
-      "symbol": "BLS",
-      "error": "single positional indexer is out-of-bounds"
-    }
-  ]
+  "errors": []
 }
